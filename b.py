@@ -29,3 +29,4 @@ def get_weather(location: str) -> str:
 agent = create_agent(model, tools=[search, get_weather])
 res=agent.invoke("What is the weather like in New York City?")
 print(res)
+print("ceshi测试")
